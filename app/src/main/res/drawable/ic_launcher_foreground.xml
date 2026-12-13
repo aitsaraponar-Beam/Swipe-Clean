@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Swipe Card" icon: stacked photo cards with swipe arrows (yellow = delete, white = keep) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:rotation="12" android:pivotX="54" android:pivotY="54">
+        <path android:fillColor="#59FFFFFF"
+            android:pathData="M44,31h20a8,8 0,0 1,8 8v30a8,8 0,0 1,-8 8h-20a8,8 0,0 1,-8 -8v-30a8,8 0,0 1,8 -8z" />
+    </group>
+    <group android:rotation="-8" android:pivotX="54" android:pivotY="54">
+        <path android:fillColor="#FFFFFFFF"
+            android:pathData="M44,31h20a8,8 0,0 1,8 8v30a8,8 0,0 1,-8 8h-20a8,8 0,0 1,-8 -8v-30a8,8 0,0 1,8 -8z" />
+        <path android:fillColor="#FFFFC83D"
+            android:pathData="M60,43m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+        <path android:fillColor="#FF00A3B8"
+            android:pathData="M40,71L49,57L56,65L61,60L68,71Z" />
+    </group>
+    <path android:strokeColor="#FFFFC83D" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M32,54H26M29,51L26,54L29,57" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M76,54H82M79,51L82,54L79,57" />
+</vector>
